@@ -6,7 +6,9 @@
 ## Blocking — Before Anything Goes Live
 
 - [x] Run pending Supabase SQL migrations ✅ 2026-07-12
-- [x] Flip DNS — `pinpointrewards.com → 76.76.21.21`, `www → cname.vercel-dns.com` ✅ live 2026-07-11
+- [ ] Flip DNS — `pinpointrewards.com → 76.76.21.21`, `www → cname.vercel-dns.com`
+  - **Not actually live** — confirmed 2026-11-17 that pinpointrewards.com still resolves to the legacy IIS box (Vercel has the domain attached on its end and is sending "not configured properly" emails). The 2026-07-11 "live" note above was wrong, or DNS was flipped then and reverted.
+  - **Deliberately held per Matt** — don't flip until the Vercel site is fully ready; this is a decision, not an oversight.
 - [x] Receive tester feedback from Client Alpha (Android) + Client Beta (iOS)
 - [x] Incorporate any fixes from tester feedback
 - [ ] Final EAS build — bump iOS buildNumber + Android versionCode
