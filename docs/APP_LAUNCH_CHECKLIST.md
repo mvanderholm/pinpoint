@@ -51,7 +51,7 @@
 - [ ] Terms of Service screen + consent checkbox on enrollment
   - `/terms/` page live at pinpointrewards.com/terms/ ✅ 2026-07-14
   - Enrollment checkbox + Profile link already in app code (ships with next EAS build)
-  - Placeholder replaced with "Pinpoint Rewards" ✅ 2026-11-17 — **unverified against the actual registered legal entity** (Apple Developer org is on file as "PinPoint Card, Inc.", which may not match). Still needed: confirm correct legal entity name + attorney review of arbitration clause.
+  - Entity name updated to "PinPoint Card, Inc." ✅ 2026-12-07 (matches Apple Developer's registered org). Still needed: attorney review of arbitration clause.
 - [x] Forced update mechanism ✅ 2026-07-12
   - Supabase `app_config` table + `/api/config` Vercel route + blocking modal in App.js
   - To trigger: `update app_config set min_ios_version = '3.1.0', min_android_version = '3.1.0' where id = 1;`
